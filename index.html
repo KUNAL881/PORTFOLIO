@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anshuman Acharya — AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Anshuman Acharya, B.Tech CSE (AI & ML) at GIET University." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ░░░ CURSOR ░░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- ░░░ BACK TO TOP ░░░ -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ░░░ NAVIGATION ░░░ -->
+  <header class="nav-wrap" id="navbar">
+    <nav class="nav">
+      <a class="nav-logo" href="#hero">
+        <span class="logo-bracket">[</span>AA<span class="logo-bracket">]</span>
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ░░░ HERO ░░░ -->
+    <section class="hero" id="hero">
+      <canvas class="hero-canvas" id="heroCanvas"></canvas>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">
+          <span class="eyebrow-line"></span>
+          B.Tech CSE · AI &amp; ML Specialization
+          <span class="eyebrow-line"></span>
+        </p>
+        <h1 class="hero-name">
+          <span class="name-line" data-delay="0">Anshuman</span>
+          <span class="name-line accent-text" data-delay="150">Acharya</span>
+        </h1>
+        <p class="hero-sub reveal" data-delay="300">
+          Building intelligent systems at the edge of<br>
+          <span class="highlight">Artificial Intelligence</span> &amp; <span class="highlight">Machine Learning</span>
+        </p>
+        <div class="hero-status reveal" data-delay="450">
+          <span class="status-dot"></span>
+          Currently enrolled @ GIET University · 2024–2028
+        </div>
+        <div class="hero-ctas reveal" data-delay="550">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ░░░ ABOUT ░░░ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">01</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card glass reveal">
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+            <div class="about-avatar" aria-hidden="true">
+              <div class="avatar-hex">
+                <span>AA</span>
+              </div>
+              <div class="avatar-ring ring-1"></div>
+              <div class="avatar-ring ring-2"></div>
+            </div>
+            <div class="about-info">
+              <h3 class="about-name">Anshuman Acharya</h3>
+              <p class="about-role">AI / ML Engineer · Full-Stack Developer</p>
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <p>
+              I'm a first-year <strong>B.Tech Computer Science &amp; Engineering</strong> student at
+              Gandhi Institute of Engineering &amp; Technology, specialising in
+              <strong>Artificial Intelligence and Machine Learning</strong>.
+            </p>
+            <p>
+              My core proficiency lies in <span class="tag-inline">C</span> and
+              <span class="tag-inline">Python</span>, complemented by hands-on experience with
+              <span class="tag-inline">JavaScript</span>, <span class="tag-inline">HTML/CSS</span>,
+              <span class="tag-inline">SQL</span>, and <span class="tag-inline">Flask</span>.
+            </p>
+            <p>
+              My goal is to bridge theoretical ML research with real-world engineering —
+              building systems that are not only intelligent, but actually ship. I thrive on
+              turning ambiguous problems into clean, working solutions.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num">2+</span>
+                <span class="stat-label">Projects Built</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Technologies</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">2024</span>
+                <span class="stat-label">GIET Enrolled</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ SKILLS ░░░ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">02</span>
+          <h2 class="section-title">Technical Skills</h2>
+        </div>
+        <div class="skills-board">
+          <div class="skill-group glass reveal">
+            <div class="skill-group-label">
+              <span class="sg-icon">⟨/⟩</span>Languages
+            </div>
+            <div class="badge-grid">
+              <span class="badge badge-lang">C</span>
+              <span class="badge badge-lang">Python</span>
+              <span class="badge badge-lang">JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-group glass reveal" data-delay="80">
+            <div class="skill-group-label">
+              <span class="sg-icon">⬡</span>Web / Backend
+            </div>
+            <div class="badge-grid">
+              <span class="badge badge-web">HTML5</span>
+              <span class="badge badge-web">CSS3</span>
+              <span class="badge badge-web">Flask</span>
+              <span class="badge badge-web">SQL</span>
+            </div>
+          </div>
+          <div class="skill-group glass reveal" data-delay="160">
+            <div class="skill-group-label">
+              <span class="sg-icon">◈</span>Concepts
+            </div>
+            <div class="badge-grid">
+              <span class="badge badge-concept">OOP</span>
+              <span class="badge badge-concept">Basic DSA</span>
+              <span class="badge badge-concept">ML Fundamentals</span>
+            </div>
+          </div>
+          <div class="skill-group glass reveal" data-delay="240">
+            <div class="skill-group-label">
+              <span class="sg-icon">⚙</span>Tools
+            </div>
+            <div class="badge-grid">
+              <span class="badge badge-tool">VS Code</span>
+              <span class="badge badge-tool">Git</span>
+              <span class="badge badge-tool">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ PROJECTS ░░░ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <!-- Featured -->
+          <article class="project-card project-featured glass reveal">
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+            <div class="project-top">
+              <span class="project-badge">⭐ Featured</span>
+              <div class="project-links">
+                <a href="#" class="p-link" aria-label="Source code">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-icon-wrap" aria-hidden="true">
+              <div class="p-icon">🏥</div>
+            </div>
+            <h3 class="project-title">Hospital Management System</h3>
+            <p class="project-desc">
+              A full-featured web application built with Python and Flask that streamlines hospital operations.
+              Manages patient records, doctor appointments, ward allocations, and billing — backed by a
+              relational SQL database for robust data integrity.
+            </p>
+            <ul class="project-features">
+              <li>CRUD operations for patient &amp; doctor records</li>
+              <li>Appointment scheduling &amp; conflict resolution</li>
+              <li>Role-based access (Admin / Doctor / Receptionist)</li>
+              <li>SQL-driven reporting &amp; data export</li>
+            </ul>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Flask</span>
+              <span class="stack-tag">SQL</span>
+              <span class="stack-tag">HTML/CSS</span>
+              <span class="stack-tag">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Placeholder 2 -->
+          <article class="project-card glass reveal" data-delay="100">
+            <div class="card-corner tl"></div><div class="card-corner tr"></div>
+            <div class="card-corner bl"></div><div class="card-corner br"></div>
+            <div class="project-top">
+              <span class="project-badge badge-wip">🔬 In Progress</span>
+            </div>
+            <div class="project-icon-wrap" aria-hidden="true">
+              <div class="p-icon">🤖</div>
+            </div>
+            <h3 class="project-title">ML Prediction Engine</h3>
+            <p class="project-desc">
+              Exploring supervised learning models for real-world classification problems.
+              Building a modular Python pipeline with clean data preprocessing and model evaluation loops.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Scikit-learn</span>
+              <span class="stack-tag">Pandas</span>
+              <span class="stack-tag">NumPy</span>
+            </div>
+          </article>
+
+          <!-- Placeholder 3 -->
+          <article class="project-card glass reveal" data-delay="200">
+            <div class="card-corner tl"></div><div class="card-corner tr"></div>
+            <div class="card-corner bl"></div><div class="card-corner br"></div>
+            <div class="project-top">
+              <span class="project-badge badge-wip">📐 Planned</span>
+            </div>
+            <div class="project-icon-wrap" aria-hidden="true">
+              <div class="p-icon">📊</div>
+            </div>
+            <h3 class="project-title">Data Visualisation Dashboard</h3>
+            <p class="project-desc">
+              An interactive analytics dashboard powered by Flask, rendering dynamic charts from live
+              SQL queries — making complex datasets readable at a glance.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">Flask</span>
+              <span class="stack-tag">SQL</span>
+              <span class="stack-tag">Chart.js</span>
+              <span class="stack-tag">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ EDUCATION ░░░ -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="edu-timeline">
+          <div class="edu-item reveal">
+            <div class="edu-marker">
+              <div class="edu-dot"></div>
+              <div class="edu-line"></div>
+            </div>
+            <div class="edu-card glass">
+              <div class="card-corner tl"></div><div class="card-corner tr"></div>
+              <span class="edu-period">2024 — 2028</span>
+              <h3 class="edu-degree">B.Tech — Computer Science &amp; Engineering</h3>
+              <p class="edu-spec">Specialization: Artificial Intelligence &amp; Machine Learning</p>
+              <p class="edu-school">Gandhi Institute of Engineering &amp; Technology (GIET), Gunupur</p>
+            </div>
+          </div>
+          <div class="edu-item reveal" data-delay="100">
+            <div class="edu-marker">
+              <div class="edu-dot"></div>
+              <div class="edu-line"></div>
+            </div>
+            <div class="edu-card glass">
+              <div class="card-corner tl"></div><div class="card-corner tr"></div>
+              <span class="edu-period">Higher Secondary</span>
+              <h3 class="edu-degree">Class XII — Science Stream</h3>
+              <p class="edu-school">Kendriya Vidyalaya Sangathan (KVS)</p>
+            </div>
+          </div>
+          <div class="edu-item reveal" data-delay="200">
+            <div class="edu-marker">
+              <div class="edu-dot"></div>
+            </div>
+            <div class="edu-card glass">
+              <div class="card-corner tl"></div><div class="card-corner tr"></div>
+              <span class="edu-period">Matriculation</span>
+              <h3 class="edu-degree">Class X — Secondary Education</h3>
+              <p class="edu-school">St. Antony School</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ CONTACT ░░░ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Contact</h2>
+        </div>
+        <p class="contact-intro reveal">
+          Open to internships, collaborations, and interesting conversations about AI.
+          Reach out — I respond fast.
+        </p>
+        <div class="contact-grid">
+          <a class="contact-card glass reveal" href="mailto:24cseaiml242.anshumanacharya@giet.edu">
+            <div class="card-corner tl"></div><div class="card-corner tr"></div>
+            <div class="contact-icon">✉</div>
+            <div class="contact-info">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">aaacharya01@gmail.com</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a class="contact-card glass reveal" href="tel:+917847062708" data-delay="80">
+            <div class="card-corner tl"></div><div class="card-corner tr"></div>
+            <div class="contact-icon">📞</div>
+            <div class="contact-info">
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+91 78470 62708</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a class="contact-card glass reveal" href="https://linkedin.com/in/kunal-chauliaganj" target="_blank" rel="noopener noreferrer" data-delay="160">
+            <div class="card-corner tl"></div><div class="card-corner tr"></div>
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/kunal-chauliaganj</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░░ FOOTER ░░░ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">[AA]</span>
+      <span class="footer-copy">© 2024 Anshuman Acharya. Built with HTML, CSS &amp; Vanilla JS.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
